@@ -1,0 +1,31 @@
+name: Bug report
+description: Something isn't working as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: This tracker is public. Please leave out customer data, file links and other confidential details. For private questions, email support@tmappify.com.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw instead
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options: [Project page, Issue panel, Somewhere else]
+    validations:
+      required: true
+  - type: dropdown
+    id: file
+    attributes:
+      label: File type
+      options: [Google Sheets, Excel file, Not about a file]
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+      placeholder: Chrome on Windows
